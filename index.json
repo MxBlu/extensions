@@ -1,0 +1,379 @@
+[
+  {
+    "name": "Tachiyomi: MangaDex",
+    "pkg": "eu.kanade.tachiyomi.extension.all.mangadex",
+    "apk": "tachiyomi-all.mangadex-v1.4.208.apk",
+    "lang": "all",
+    "code": 208,
+    "version": "1.4.208",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "MangaDex",
+        "lang": "en",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "af",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "sq",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ar",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "az",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "eu",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "be",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "bn",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "bg",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "my",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ca",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "zh-Hans",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "zh-Hant",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "cv",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "hr",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "cs",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "da",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "nl",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "eo",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "et",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "fil",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "fi",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "fr",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ka",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "de",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "el",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "he",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "hi",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "hu",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ga",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "id",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "it",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "jv",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ja",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "kk",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ko",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "la",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "lt",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ms",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "mn",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ne",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "no",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "fa",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "pl",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "pt-BR",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "pt",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ro",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ru",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "sr",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "sk",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "es-419",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "es",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "sv",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ta",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "te",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "th",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "tr",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "uk",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "ur",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "uz",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      },
+      {
+        "name": "MangaDex",
+        "lang": "vi",
+        "id": "",
+        "baseUrl": "https://mangadex.org"
+      }
+    ]
+  }
+]
